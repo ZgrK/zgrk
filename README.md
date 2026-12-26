@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZgrK/zgrk/output/hero-dark.svg">
-  <img src="https://raw.githubusercontent.com/ZgrK/zgrk/output/hero-light.svg" width="100%" alt="Özgür Karalar, co-founder and CTO at Unbelievable.Digital, above a chart of daily GitHub contributions">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZgrK/zgrk/output/city-dark.svg">
+  <img src="https://raw.githubusercontent.com/ZgrK/zgrk/output/city-light.svg" width="100%" alt="Özgür Karalar, co-founder and CTO at Unbelievable.Digital, above a city by the sea with one building per day of GitHub contributions">
 </picture>
 
 I build AI agents, automation and e-commerce systems from Varna, on the Black Sea. If a team does something by hand twice, I want software doing it the third time. I'm also credited as a contributor to WordPress 5.6.
