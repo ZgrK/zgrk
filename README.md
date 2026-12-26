@@ -27,6 +27,6 @@ I build AI agents, automation and e-commerce systems from Varna, on the Black Se
 - **Infrastructure:** Cloudflare, Docker, PostgreSQL, Redis
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZgrK/zgrk/output/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/ZgrK/zgrk/output/snake-light.svg" width="100%" alt="A snake eating my GitHub contribution graph">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZgrK/zgrk/output/line-dark.svg">
+  <img src="https://raw.githubusercontent.com/ZgrK/zgrk/output/line-light.svg" width="100%" alt="Twice by hand, then never again: invoices, orders, shipping, reports and emails go into a machine as paperwork and come out finished">
 </picture>

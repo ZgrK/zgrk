@@ -17,6 +17,7 @@ jobs:
         run: |
           python3 scripts/images.py ZgrK dist
           python3 scripts/city_v2.py ZgrK dist
+          python3 scripts/line.py dist
       # README loads the images from the "output" branch, so main stays free of daily commits.
       - uses: crazy-max/ghaction-github-pages@v4
         with:
